@@ -1,5 +1,5 @@
 # Configurable variables
-CXX ?= g++-15
+CXX ?= c++
 TARGET ?= cpp-playground
 CXXSTD ?= c++23
 BUILD_TYPE ?= Release
