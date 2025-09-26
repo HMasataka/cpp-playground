@@ -1,0 +1,18 @@
+[
+  {
+    "directory": "/Users/hisasue/go/src/github.com/HMasataka/cpp-playground",
+    "arguments": [
+      "clang++",
+      "-O2",
+      "-std=c++23",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-c",
+      "main.cpp",
+      "-o",
+      "build/main.o"
+    ],
+    "file": "main.cpp"
+  }
+]
